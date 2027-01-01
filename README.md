@@ -1,6 +1,10 @@
 # Hibiki ひびき手帳
 
-## GitHub Pages で使う
+## 公開版の利用方法
+
+https://keiroom.github.io/hibiki/ を開き、「Google 連携」から各アカウントを個別に認証します。公開版はテストユーザー限定で設定済みです。ID入力や設定ファイルは不要です。タスクと手書きは端末ごとの保存です。
+
+## 別の環境で自分のアプリとして公開する場合（詳細設定を使用）
 1. GitHubで新しいリポジトリを作成し、ZIPを展開して index.html と README.md を main ブランチ直下にアップロードします。公開リポジトリには個人データやバックアップを入れないでください。
 2. Settings → Pages → Deploy from a branch → main → / (root) → Save。発行された HTTPS URL を開きます。専用の信頼できるオリジンを推奨します。同一ユーザーの github.io 配下の別プロジェクトとはブラウザ保存領域を共有します。
 3. https://console.cloud.google.com/ でプロジェクトを作成し Google Calendar API を有効化します。

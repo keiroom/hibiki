@@ -56,24 +56,26 @@ $('tf').onsubmit=e=>{e.preventDefault();let title=$('nameT').value.trim();if(!ti
 let preferred=JSON.parse(localStorage.hibikiPair||'[]')
 function settings(){
 openBox('Google 連携・設定',`<p>各アカウントのメインカレンダーを表示します。ページ再読み込み後と認証期限切れ時は再接続してください。</p>
-<label>個人用アカウント設定を読み込む<input id="pairFile" type="file" accept=".json"></label><small>この端末の接続先候補です。アクセス制限機能ではありません。</small>
+<details><summary>詳細設定（通常は変更不要）</summary><label>個人用アカウント設定を読み込む（任意）<input id="pairFile" type="file" accept=".json"></label><small>この端末の接続先候補です。アクセス制限機能ではありません。</small>
 <label>ウェブ用 OAuth クライアント ID<input id="cid" value="${esc(localStorage.hibikiClient||DEFAULT_ID)}" placeholder="…apps.googleusercontent.com"></label>
-<small>承認済みの JavaScript 生成元　${esc(location.origin)}</small>
+<small>承認済みの JavaScript 生成元　${esc(location.origin)}</small></details>
 ${accounts.map((a,i)=>`<hr><div class="row">${dot(inks[i])}<span class="grow">${esc(a.email)} ${a.status}</span><button onclick="disconnect(${i})">切断</button></div>`).join('')}
 <p><button class="primary" id="connect">Google で追加・再接続</button>${preferred.map((mail,i)=>'<button style="display:block;margin-top:6px;max-width:100%;overflow-wrap:anywhere" onclick="login(preferred['+i+'])">'+esc(mail)+'</button>').join('')}</p><small id="info"></small><hr><h3>タスクと手書き</h3><p>このブラウザだけに保存されます。バックアップは個人情報を含む場合があります。</p><br><button onclick="backup()">書き出す</button><label>バックアップから復元<input type="file" accept=".json" id="restore"></label>`)
+if(!window.google?.accounts?.oauth2&&!document.getElementById('gis')&&location.protocol==='https:'){
+let script=document.createElement('script');script.id='gis';script.src='https://accounts.google.com/gsi/client';script.onerror=()=>script.remove();document.head.append(script)}
 $('restore').onchange=async e=>{try{let data=JSON.parse(await e.target.files[0].text());if(!Array.isArray(data)||!data.every(t=>typeof t.title==='string'&&Number.isInteger(t.p)&&pri[t.p]&&Number.isInteger(t.s)&&states[t.s]&&typeof t.due==='string'&&(!t.due||/^\d{4}-\d\d-\d\d$/.test(t.due))&&Array.isArray(t.lines)&&t.lines.every(l=>Array.isArray(l)&&l.length&&l.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)))))throw Error();if(confirm('現在のタスクを上書きして '+data.length+' 件を復元しますか？')){demo=false;save(data)}}catch{alert('バックアップを確認してください')}}
 $('connect').onclick=()=>login()
 $('pairFile').onchange=async e=>{try{let p=JSON.parse(await e.target.files[0].text()).accounts;if(!Array.isArray(p)||p.length!==2||!p.every(m=>typeof m==='string'&&m.includes('@'))||p[0]===p[1])throw Error();localStorage.hibikiPair=JSON.stringify(p);preferred=p;settings()}catch{alert('アカウント設定ファイルを確認してください')}}
 }
 function backup(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(real)],{type:'application/json'}));a.download='Hibiki-'+now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
 window.addEventListener('storage',e=>{if(e.key==='hibiki'){real=JSON.parse(e.newValue||'[]');if(!demo){tasks=real;modal.close();render();msg('別タブの変更を反映しました')}}})
-const DEFAULT_ID='', api='https://www.googleapis.com/calendar/v3/calendars/primary/events'
+const DEFAULT_ID='310002163537-huldhldv6ii348v1g868udctc47mae6i.apps.googleusercontent.com', api='https://www.googleapis.com/calendar/v3/calendars/primary/events'
 function disconnect(i){accounts.splice(i,1);sync();settings()}
 function login(hint){
 let id=$('cid').value.trim()
 if(location.protocol==='file:')return alert('Google連携には GitHub Pages または localhost が必要です')
 if(!/^[\w-]+\.apps\.googleusercontent\.com$/.test(id))return alert('ウェブ用のクライアント ID を確認してください')
-if(!window.google?.accounts?.oauth2){$('info').textContent='Google 認証を読み込んでいます…';let s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.onload=()=>{$('info').textContent='準備完了。もう一度追加ボタンを押してください。'};s.onerror=()=>alert('Google に接続できません');document.head.append(s);return}
+if(!window.google?.accounts?.oauth2&&$('gis')){$('info').textContent='Google 認証を準備中です。数秒後にもう一度押してください。';return}if(!window.google?.accounts?.oauth2){$('info').textContent='Google 認証を読み込んでいます…';let s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.onload=()=>{$('info').textContent='準備完了。もう一度追加ボタンを押してください。'};s.onerror=()=>alert('Google に接続できません');document.head.append(s);return}
 localStorage.hibikiClient=id
 google.accounts.oauth2.initTokenClient({client_id:id,scope:'openid email https://www.googleapis.com/auth/calendar.events.owned',hint:hint||undefined,prompt:hint?'':'select_account',error_callback:()=>alert('認証画面を確認してください'),callback:async r=>{
 try{if(!r.access_token)throw Error()
