@@ -1,0 +1,134 @@
+<!doctype html><html lang="ja"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hibiki | ひびき手帳</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f4;color:#213e3d;font:14px/1.55 "Yu Gothic UI",Meiryo,sans-serif;--green:#137767;--line:#e4ebe7;--muted:#617774}main,header{max-width:1620px;margin:auto;padding:0 3vw}header,.row,nav,.head{display:flex;align-items:center;gap:9px}header{min-height:76px;flex-wrap:wrap;padding-block:12px}header b{font:bold 28px Georgia;letter-spacing:-1px}header svg{width:36px}nav,.head{justify-content:space-between}.push{margin-left:auto}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #d9e3df;border-radius:9px;padding:8px 12px;min-width:0}button{cursor:pointer;font-weight:600}button:hover{background:#e6f3ed;color:#13574e}.primary,.on{background:var(--green);color:white;border-color:transparent}.plain{background:transparent;border:0;padding:6px 9px}.arr{font:23px/1 Georgia}.grid{display:grid;grid-template-columns: .96fr 1.15fr 1.12fr;gap:16px;margin-bottom:16px;align-items:stretch}section,dialog{min-width:0;border:1px solid var(--line);border-radius:19px;background:white;padding:20px;box-shadow:0 4px 12px #123c3205}h2,h3,p{margin:0}h2{font-size:17px}h3{font-size:15px}small,.sub{color:var(--muted);font-size:12px}.hero{background:#dfeee6;position:relative;overflow:hidden;border:0}.hero svg{position:absolute;bottom:0;left:0;width:100%;height:70%}.hero div{position:relative}.hero strong{font: bold 36px Georgia}.hero span{font-size:17px}.top section{min-height:210px}.ring{width:122px;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;flex:none}.ring b{width:77%;aspect-ratio:1;display:grid;place-items:center;background:white;border-radius:50%;font-size:24px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}.bars{display:flex;align-items:end;justify-content:space-around;height:143px;text-align:center;background:repeating-linear-gradient(0deg,transparent 0 33px,#edf1ef 33px 34px)}.bars button{width:14%;padding:0;font-size:12px}.bar{margin:4px auto;width:54%;border-radius:5px 5px 0 0;background:#aed7ca}.head{min-height:38px;margin-bottom:12px}.cal{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;gap:3px}.cal button{height:47px;border:0;padding:4px;font-weight:500}.cal button div{height:8px;line-height:7px}.cal i{width:6px;height:6px;margin:1px}.cal>*:nth-child(7n){color:#cb685d}.cal>*:nth-child(7n+6){color:#4578ac}.cal .other{opacity:.43}.cal .today{box-shadow:inset 0 0 0 1px var(--green)}.cal .on{color:white}.day{display:flex;gap:10px;border-top:1px solid var(--line);padding:9px 4px;min-height:60px;align-items:center}.focus{background:#f0f8f4;border-radius:10px}.day>button{width:45px;flex:none;padding:3px}.event{display:block;text-align:left;width:100%;border:none;border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 11%,white);margin:3px 0;font-size:13px;padding:7px;overflow-wrap:anywhere}.grow{flex:1;min-width:0;overflow-wrap:anywhere}.task{padding:13px 0;border-bottom:1px solid var(--line)}.check{width:21px;height:21px;border:1.5px solid #99b4ae;border-radius:7px;padding:0;flex:none}.task select{font-size:12px;padding:6px;border:0}.tabs{display:flex;gap:3px;flex-wrap:wrap;margin-bottom:10px}.tabs button{font-size:12px;padding:6px 9px}dialog{width:min(480px,95vw);color:inherit}dialog::backdrop{background:#102b2b66}label{display:block;margin:13px 0}label>*:not([type=checkbox]),canvas{display:block;width:100%;margin-top:4px}canvas{touch-action:none;border:1px solid var(--line);background:radial-gradient(#cbdcd5 1px,transparent 1px) 0 0/17px 17px;border-radius:10px}#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#193e38;color:white;padding:12px 18px;border-radius:14px;z-index:10}#toast:empty{display:none}.wrap{flex-wrap:wrap;overflow-wrap:anywhere;min-width:0;max-width:100%}.scroll{max-height:52vh;overflow:auto}.mobile{display:none}hr{border:0;border-top:1px solid var(--line);margin:16px 0}
+@media(max-width:1120px){section{padding:13px}.grid{gap:9px}main,header{padding-inline:1.5vw}.ring{width:96px}.row{gap:5px}.head{flex-wrap:wrap}}
+@media(max-width:940px){.grid{grid-template-columns:1fr 1fr}.grid section:last-child{grid-column:1/-1}.top section:last-child{display:none}.scroll{max-height:none}}
+@media(max-width:660px){main,header{padding-inline:12px}.grid{display:block}.top{display:grid;grid-template-columns:42% 1fr}.top section{min-height:150px;padding:10px}.hero strong{font-size:23px}.hero span{font-size:12px}.ring{width:62px}.ring b{font-size:15px}.top h2{font-size:13px}.top .row{font-size:11px}.mobile{display:flex}.bottom section:not(.active){display:none}header b{font-size:23px}header button{font-size:12px;padding:8px}header{gap:5px}.desktop{display:none}header svg{width:26px}.cal button{height:44px}}
+</style>
+<header><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#137767"/><path d="M7 12Q15 11 20 16Q25 11 33 12V29Q25 28 20 32Q15 28 7 29Z" fill="#fff"/><path stroke="#137767" d="M20 15V32"/><circle cx="20" cy="9" r="4" fill="#ffce79"/></svg><b>Hibiki</b><small class="desktop">ひびき手帳</small><button class="push" onclick="settings()">Google 連携<span id="count"></span></button><button onclick="sync()" title="予定を更新" aria-label="予定を更新">↻</button><button class="primary" onclick="schedule()">＋ 予定</button></header>
+<main id="app"></main><dialog id="modal"></dialog><div id="toast" role="status"></div>
+<script>
+const $=id=>document.getElementById(id), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;'), pad=n=>String(n).padStart(2,'0'), key=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()), date=s=>new Date(s+'T12:00'), add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12), monday=d=>add(d,-((d.getDay()+6)%7)), fmt=d=>(d.getMonth()+1)+'/'+d.getDate(), days='日月火水木金土', seq=n=>Array.from({length:n},(_,i)=>i), colors=['#5886ce','#df9b40','#9582c4','#168874'], states=['未対応','進行中','保留','完了'], pri=['高','中','低'], inks=['#157e72','#8665c4'], dot=c=>'<i class="dot" style="background:'+c+'"></i>'
+let selected=new Date(), tab=1, filter=0, accounts=[], tasks=JSON.parse(localStorage.hibiki||'[]'), demo=false, real=tasks, timer, version=0, busy=false
+const start=()=>monday(new Date(selected.getFullYear(),selected.getMonth(),1)), now=()=>key(new Date())
+function msg(s){clearTimeout(timer);$('toast').textContent=s;timer=setTimeout(()=>$('toast').textContent='',4500)}
+function save(next){if(!demo){try{localStorage.hibiki=JSON.stringify(next)}catch{return alert('保存できません。空き容量とブラウザ設定を確認してください。')}real=next}tasks=next;$('modal').close();render()}
+function go(d,t=tab){let old=key(start());selected=d;tab=t;render();if(old!==key(start()))sync()}
+function month(n){go(new Date(selected.getFullYear(),selected.getMonth()+n,1))}
+function sample(){demo=!demo;tasks=demo?['販売プランを確認','週次レポートを作成','チームに資料を共有','次回の打ち合わせ準備','予約状況の確認','メール返信','経費精算'].map((title,i)=>({title,p:i%3,s:[1,0,2,0,3,3,3][i],due:key(add(selected,i)),lines:[]})):real;filter=0;render()}
+function events(d){if(demo)return seq([1,3,2,1,2,1,0][(d.getDay()+6)%7]).map(i=>({title:['朝会','企画ミーティング','歯科予約'][i],time:['09:00','13:30','17:00'][i],a:i%2}))
+return accounts.flatMap((a,j)=>a.events.filter(e=>e.from<=key(d)&&e.to>=key(d)).map(e=>({...e,a:j,time:e.from<key(d)?'継続':e.time}))).sort((a,b)=>a.time.localeCompare(b.time,'ja'))}
+function render(){
+let d=selected,w=monday(d),week=seq(7).map(i=>add(w,i)),nums=states.map((_,i)=>tasks.filter(t=>t.s===i).length),n=tasks.length, pct=Math.round(100*nums[3]/(n||1)),bars=week.map(x=>events(x).length),k=0, list=tasks.map((t,i)=>({...t,i})).filter(t=>filter===1?t.s===3:t.s!==3&&(!filter||t.due===key(d))).sort((a,b)=>a.p-b.p||(a.due||'9').localeCompare(b.due||'9'))
+$('count').textContent=accounts.length?' '+accounts.length+'/2':''
+$('app').innerHTML=`
+<div class="grid top"><section class="hero">
+<svg viewBox="0 0 400 160" preserveAspectRatio="none"><circle cx="305" cy="66" r="40" fill="#ffcf81"/><path fill="#b4d7c7" d="M0 90Q65 40 160 85T400 45V160H0"/><path fill="#77b1a0" d="M0 130Q110 130 220 87T400 109V160H0"/><path fill="#397e73" d="M0 91Q70 80 188 130T400 90V160H0"/><path fill="#225b54" d="M0 150Q110 154 220 127T400 136V160H0"/><path fill="none" stroke="#396858" stroke-width="2" d="M210 40q6 -3 12 3q4 -8 12 -8M243 26q4 -2 8 2q3 -5 9 -5"/></svg>
+<div><small>${d.getFullYear()}年　${key(d)===now()?'今日':'選択日'}</small><br><strong>${d.getMonth()+1}月${d.getDate()}日</strong> <span>${days[d.getDay()]}曜日</span><p>予定 ${events(d).length} 件</p></div></section>
+<section><nav><h2>タスク進捗</h2><small>全 ${n} 件</small></nav><div class="row" style="justify-content:space-around;margin-top:16px"><div class="ring" style="background:${n?'conic-gradient('+nums.map((v,i)=>colors[i]+' '+k+'% '+(k+=100*v/n)+'%').join(',')+')':'#edf2ef'}"><b>${pct}%</b></div><div style="width:44%">${[3,1,0,2].map(i=>`<nav style="margin:6px 0"><span>${dot(colors[i])}${states[i]}</span><b>${nums[i]}</b></nav>`).join('')}</div></div></section>
+<section><nav><h2>週間の予定</h2><small>合計 ${bars.reduce((a,b)=>a+b)} 件（日別）</small></nav><div class="bars">${week.map((x,i)=>`<button class="plain" onclick="go(date('${key(x)}'),1)">${bars[i]}<div class="bar" style="height:${4+84*bars[i]/Math.max(1,...bars)}px;${key(x)===key(d)?'background:var(--green)':''}"></div>${days[x.getDay()]}</button>`).join('')}</div></section></div>
+<nav class="wrap" style="margin:14px 0"><div class="row wrap">${demo?'サンプル表示中　変更は保存されません':accounts.map((a,i)=>dot(inks[i])+esc(a.email)+' '+a.status).join('　')||'<button class="plain" onclick="settings()">Googleカレンダーを接続</button>'}</div>${!accounts.length?'<button onclick="sample()">'+(demo?'サンプル終了':'サンプルを見る')+'</button>':''}<button onclick="go(new Date())">今日</button></nav>
+<nav class="mobile tabs">${['月間','週間','タスク'].map((s,i)=>`<button class="grow ${tab===i?'on':''}" onclick="tab=${i};render()">${s}</button>`).join('')}</nav>
+<div class="grid bottom"><section class="${tab===0?'active':''}"><div class="head"><h2>${d.getFullYear()}年 ${d.getMonth()+1}月</h2><div><button class="plain arr" aria-label="前月" onclick="month(-1)">‹</button><button class="plain arr" aria-label="翌月" onclick="month(1)">›</button></div></div>
+<div class="cal">${[...'月火水木金土日'].map(s=>'<small>'+s+'</small>').join('')}${seq(42).map(i=>{let x=add(start(),i),s=key(x);return `<button class="${x.getMonth()!=d.getMonth()?'other ':''}${s===now()?'today ':''}${s===key(d)?'on':''}" onclick="go(date('${s}'),1)">${x.getDate()}<div>${[...new Set(events(x).map(e=>e.a))].map(j=>dot(inks[j])).join('')}${tasks.some(t=>t.due===s&&t.s!==3)?dot('#edac49'):''}</div></button>`}).join('')}</div><hr><small>${dot(inks[0])}予定 1　${dot(inks[1])}予定 2　${dot('#edac49')}タスク期限</small></section>
+<section class="${tab===1?'active':''}"><div class="head"><h2>週間　${fmt(w)} – ${fmt(week[6])}</h2><div><button class="plain arr" aria-label="前週" onclick="go(add(selected,-7))">‹</button><button class="plain arr" aria-label="翌週" onclick="go(add(selected,7))">›</button></div></div><div class="scroll">${week.map(x=>`<div class="day ${key(x)===key(d)?'focus':''}"><button class="plain" onclick="go(date('${key(x)}'))">${x.getDate()} <small>${days[x.getDay()]}</small></button><div class="grow">${events(x).map((e,i)=>`<button class="event" style="--c:${inks[e.a]}" onclick="detail('${key(x)}',${i})">${e.time}　${esc(e.title)}</button>`).join('')||'<small>予定なし</small>'}</div><button class="plain" aria-label="予定を追加" onclick="schedule('${key(x)}')">＋</button></div>`).join('')}</div></section>
+<section class="${tab===2?'active':''}"><div class="head"><h2>タスク <small>${n-nums[3]} 件</small></h2><button class="primary" onclick="edit()">＋ タスク</button></div>
+<div class="tabs">${['未完了','完了履歴',fmt(d)+' 期限'].map((s,i)=>`<button class="${filter===i?'on':''}" onclick="filter=${i};render()">${s}</button>`).join('')}</div><div class="scroll">${list.map(t=>`<div class="row task"><button title="完了・再開" class="check" onclick="statusChange(${t.i},${t.s===3?0:3})">${t.s===3?'✓':''}</button><button style="text-align:left" class="grow plain" onclick="edit(${t.i})">${esc(t.title)||'手書きメモ'} ${t.lines.length?'✎':''}<br><small>${dot(['#e06a56','#edac49','#72aca5'][t.p])}優先度 ${pri[t.p]}　${t.due?fmt(date(t.due)):''}${t.due&&t.due<now()&&t.s!==3?' 期限超過':''}</small></button><select aria-label="進捗" style="background:${colors[t.s]}20" onchange="statusChange(${t.i},+this.value)">${opts(states,t.s)}</select></div>`).join('')||'<p class="sub" style="padding:32px 0;text-align:center">該当するタスクはありません</p>'}</div><button style="width:100%;margin-top:12px" onclick="edit(-1,true)">✎　手書きで追加</button></section></div>`
+}
+
+function opts(arr,v){return arr.map((s,i)=>`<option value="${i}" ${v===i?'selected':''}>${esc(s)}</option>`).join('')}
+function openBox(title,html){$('modal').innerHTML='<div class="head"><h2>'+title+'</h2><button class="plain" aria-label="閉じる" onclick="$(\'modal\').close()">✕</button></div>'+html;$('modal').showModal()}
+function statusChange(i,s){save(tasks.map((t,j)=>i===j?{...t,s}:t))}
+function edit(i=-1,pen=false){
+let t=tasks[i]||{title:'',p:1,s:0,due:key(selected),lines:[]},lines=t.lines.slice()
+openBox(i<0?'タスクを追加':'タスク編集',`<form id="tf"><label>タスク名<input id="nameT" maxlength="150" value="${esc(t.title)}" placeholder="手書きのみでも登録できます"></label><div class="row"><label class="grow">優先度<select id="prio">${opts(pri,t.p)}</select></label><label class="grow">進捗<select id="stage">${opts(states,t.s)}</select></label></div><label>期限（任意）<input id="due" type="date" value="${t.due}"></label><nav>手書きメモ<button type="button" id="undo">一筆戻す</button></nav><canvas id="pad" width="900" height="450"></canvas><br><nav><button type="button" id="removeT" ${i<0?'hidden':''}>削除</button><button class="primary">保存</button></nav></form>`)
+let c=$('pad'),g=c.getContext('2d'),pointer=null
+if(pen)$('nameT').blur()
+function draw(){g.clearRect(0,0,900,450);g.strokeStyle='#18554c';g.lineWidth=4;g.lineCap=g.lineJoin='round';for(let l of lines){g.beginPath();g.moveTo(...l[0]);for(let p of l)g.lineTo(...p);g.stroke()}}
+function point(e){let r=c.getBoundingClientRect();lines.at(-1).push([Math.round((e.clientX-r.left)*900/r.width),Math.round((e.clientY-r.top)*450/r.height)]);draw()}
+c.onpointerdown=e=>{if(pointer!==null)return;pointer=e.pointerId;c.setPointerCapture(pointer);lines.push([]);point(e)}
+c.onpointermove=e=>{if(e.pointerId===pointer)point(e)}
+c.onlostpointercapture=()=>pointer=null
+$('undo').onclick=()=>{lines.pop();draw()};draw()
+$('removeT').onclick=()=>{if(confirm('このタスクを削除しますか？'))save(tasks.filter((_,j)=>i!==j))}
+$('tf').onsubmit=e=>{e.preventDefault();let title=$('nameT').value.trim();if(!title&&!lines.length)return alert('名前か手書きメモを入力してください');let next=tasks.slice();next[i<0?next.length:i]={title,lines,due:$('due').value,p:+$('prio').value,s:+$('stage').value};filter=0;save(next)}
+}
+let preferred=JSON.parse(localStorage.hibikiPair||'[]')
+function settings(){
+openBox('Google 連携・設定',`<p>各アカウントのメインカレンダーを表示します。ページ再読み込み後と認証期限切れ時は再接続してください。</p>
+<label>個人用アカウント設定を読み込む<input id="pairFile" type="file" accept=".json"></label><small>この端末の接続先候補です。アクセス制限機能ではありません。</small>
+<label>ウェブ用 OAuth クライアント ID<input id="cid" value="${esc(localStorage.hibikiClient||DEFAULT_ID)}" placeholder="…apps.googleusercontent.com"></label>
+<small>承認済みの JavaScript 生成元　${esc(location.origin)}</small>
+${accounts.map((a,i)=>`<hr><div class="row">${dot(inks[i])}<span class="grow">${esc(a.email)} ${a.status}</span><button onclick="disconnect(${i})">切断</button></div>`).join('')}
+<p><button class="primary" id="connect">Google で追加・再接続</button>${preferred.map((mail,i)=>'<button style="display:block;margin-top:6px;max-width:100%;overflow-wrap:anywhere" onclick="login(preferred['+i+'])">'+esc(mail)+'</button>').join('')}</p><small id="info"></small><hr><h3>タスクと手書き</h3><p>このブラウザだけに保存されます。バックアップは個人情報を含む場合があります。</p><br><button onclick="backup()">書き出す</button><label>バックアップから復元<input type="file" accept=".json" id="restore"></label>`)
+$('restore').onchange=async e=>{try{let data=JSON.parse(await e.target.files[0].text());if(!Array.isArray(data)||!data.every(t=>typeof t.title==='string'&&Number.isInteger(t.p)&&pri[t.p]&&Number.isInteger(t.s)&&states[t.s]&&typeof t.due==='string'&&(!t.due||/^\d{4}-\d\d-\d\d$/.test(t.due))&&Array.isArray(t.lines)&&t.lines.every(l=>Array.isArray(l)&&l.length&&l.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)))))throw Error();if(confirm('現在のタスクを上書きして '+data.length+' 件を復元しますか？')){demo=false;save(data)}}catch{alert('バックアップを確認してください')}}
+$('connect').onclick=()=>login()
+$('pairFile').onchange=async e=>{try{let p=JSON.parse(await e.target.files[0].text()).accounts;if(!Array.isArray(p)||p.length!==2||!p.every(m=>typeof m==='string'&&m.includes('@'))||p[0]===p[1])throw Error();localStorage.hibikiPair=JSON.stringify(p);preferred=p;settings()}catch{alert('アカウント設定ファイルを確認してください')}}
+}
+function backup(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(real)],{type:'application/json'}));a.download='Hibiki-'+now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+window.addEventListener('storage',e=>{if(e.key==='hibiki'){real=JSON.parse(e.newValue||'[]');if(!demo){tasks=real;modal.close();render();msg('別タブの変更を反映しました')}}})
+const DEFAULT_ID='', api='https://www.googleapis.com/calendar/v3/calendars/primary/events'
+function disconnect(i){accounts.splice(i,1);sync();settings()}
+function login(hint){
+let id=$('cid').value.trim()
+if(location.protocol==='file:')return alert('Google連携には GitHub Pages または localhost が必要です')
+if(!/^[\w-]+\.apps\.googleusercontent\.com$/.test(id))return alert('ウェブ用のクライアント ID を確認してください')
+if(!window.google?.accounts?.oauth2){$('info').textContent='Google 認証を読み込んでいます…';let s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.onload=()=>{$('info').textContent='準備完了。もう一度追加ボタンを押してください。'};s.onerror=()=>alert('Google に接続できません');document.head.append(s);return}
+localStorage.hibikiClient=id
+google.accounts.oauth2.initTokenClient({client_id:id,scope:'openid email https://www.googleapis.com/auth/calendar.events.owned',hint:hint||undefined,prompt:hint?'':'select_account',error_callback:()=>alert('認証画面を確認してください'),callback:async r=>{
+try{if(!r.access_token)throw Error()
+let a={token:r.access_token,events:[],status:'',expires:Date.now()+1000*r.expires_in}
+let u=await request(a,'https://openidconnect.googleapis.com/v1/userinfo')
+if(!u.email||!u.sub)throw Error()
+if(hint&&hint.toLowerCase()!==u.email.toLowerCase())return alert('選んだアドレスと認証結果が異なります。Google で追加から本人のアカウントを確認してください。')
+a.email=u.email;a.sub=u.sub
+let i=accounts.findIndex(x=>x.sub===a.sub)
+if(i<0&&accounts.length===2)return alert('先に1件切断してください')
+accounts[i<0?accounts.length:i]=a;accounts.sort((a,b)=>preferred.indexOf(a.email)-preferred.indexOf(b.email));demo=false;tasks=real;$('modal').close();sync()
+setTimeout(()=>{if(accounts.includes(a)){a.token='';a.events=[];a.status='要再接続';render()}},r.expires_in*1000)
+}catch{alert('Google 認証に失敗しました。設定と許可を確認してください')}}}).requestAccessToken()
+}
+async function request(a,url,body){
+if(!a.token||Date.now()>=a.expires)throw Error('要再接続')
+let r=await fetch(url,{headers:{Authorization:'Bearer '+a.token,...(body?{'Content-Type':'application/json'}:{})},method:body?'POST':'GET',body:body?JSON.stringify(body):undefined,signal:AbortSignal.timeout(20000)})
+if(!r.ok)throw Error(r.status===401?'要再接続':'Google エラー '+r.status)
+return r.json()}
+const clock=d=>pad(d.getHours())+':'+pad(d.getMinutes())
+async function sync(){
+let v=++version,x=start();x.setHours(0,0,0,0);let end=add(x,42);end.setHours(0,0,0,0)
+if(!accounts.length){render();if(!demo)msg('Google 連携からアカウントを追加できます');return}
+await Promise.all(accounts.map(async a=>{
+a.status='取得中';a.events=[];render()
+try{let params=new URLSearchParams({timeMin:x.toISOString(),timeMax:end.toISOString(),singleEvents:true,orderBy:'startTime',maxResults:2500}),all=[],r
+do{r=await request(a,api+'?'+params);for(let e of r.items||[]){
+if(e.status==='cancelled')continue
+let s=e.start,b=e.end
+all.push({title:e.summary||'無題',time:s.date?'終日':clock(new Date(s.dateTime)),from:s.date||key(new Date(s.dateTime)),to:b.date?key(add(date(b.date),-1)):key(new Date(Date.parse(b.dateTime)-1)),end:b.date?'':clock(new Date(b.dateTime)),visibility:e.visibility||'default',link:e.htmlLink})}
+if(r.nextPageToken)params.set('pageToken',r.nextPageToken)
+}while(r.nextPageToken&&v===version)
+if(v===version&&a.token){a.events=all;a.status='更新 '+clock(new Date())}
+}catch(e){if(v===version)a.status=e.message.startsWith('Google')||e.message==='要再接続'?e.message:'通信失敗'}
+render()}))}
+const visibility={default:'カレンダーの既定',public:'公開',private:'非公開'}
+function detail(s,i){let e=events(date(s))[i];openBox('予定の詳細',`<div class="grow"><h2>${esc(e.title)}</h2><p>${e.from||s}　${e.time} 〜 ${e.to||''} ${e.end||''}</p>${demo?'サンプル':esc(accounts[e.a].email)+'<br>'+esc(visibility[e.visibility]||'非公開')}<hr>${/^https:\/\/(calendar|www)\.google\.com\//.test(e.link)?'<a target="_blank" rel="noopener" href="'+esc(e.link)+'">Google カレンダーで編集</a>':''}</div>`)}
+function schedule(s=key(selected)){
+if(!accounts.length)return settings()
+if(busy)return msg('登録処理中です')
+let choices=accounts.slice()
+openBox('予定を追加',`<form id="eventForm"><label>保存先<select id="account" required><option value="">アカウントを選択</option>${opts(choices.map(a=>a.email),-1)}</select></label><label>件名<input required maxlength="500" id="subject"></label><label><input type="checkbox" id="allDay"> 終日</label>${['開始','終了'].map((t,i)=>`<div class="row"><label class="grow">${t}日<input required type="date" id="d${i}" value="${s}"></label><label class="grow">時刻<input required type="time" id="h${i}" value="${i?'10':'09'}:00"></label></div>`).join('')}<small>端末の時間帯・終日の終了日は当日を含みます</small><label>公開範囲<select id="vis"><option value="default">カレンダーの既定</option><option value="private">非公開</option><option value="public">公開</option></select></label><small>公開にするとカレンダーの閲覧者に詳細が表示されます。</small><hr><button class="primary" id="post">Google カレンダーに登録</button></form>`)
+$('allDay').onchange=e=>{$('h0').disabled=$('h1').disabled=e.target.checked}
+$('d0').onchange=()=>{if($('d1').value<$('d0').value)$('d1').value=$('d0').value}
+$('eventForm').onsubmit=async e=>{
+e.preventDefault()
+let a=choices[+$('account').value],x=$('d0').value,y=$('d1').value,full=$('allDay').checked,summary=$('subject').value.trim(),vis=$('vis').value,from=new Date(x+'T'+$('h0').value),to=new Date(y+'T'+$('h1').value)
+if(!summary||(full?y<x:to<=from))return alert('件名と開始・終了を確認してください')
+if(!accounts.includes(a)||busy)return
+if(!confirm(a.email+' に「'+summary+'」を登録しますか？\n公開範囲　'+visibility[vis]))return
+busy=true;let b=$('post');b.disabled=true;b.textContent='登録中…'
+try{await request(a,api,{summary,visibility:vis,start:full?{date:x}:{dateTime:from.toISOString()},end:full?{date:key(add(date(y),1))}:{dateTime:to.toISOString()}})
+if(b.isConnected)$('modal').close();selected=date(x);tab=1;sync();msg('登録しました　'+a.email)
+}catch(err){alert('登録を確認できません。'+err.message+'\n再試行前に Google カレンダーで重複がないか確認してください。')}finally{busy=false;b.disabled=false;b.textContent='Google カレンダーに登録'}}
+}
+render()
+</script></html>
+
