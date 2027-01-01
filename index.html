@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hibiki | ひびき手帳</title>
+<!doctype html><html lang="ja"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><meta name="theme-color" content="#137767"><title>Hibiki | ひびき手帳</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6f4;color:#213e3d;font:14px/1.55 "Yu Gothic UI",Meiryo,sans-serif;--green:#137767;--line:#e4ebe7;--muted:#617774}main,header{max-width:1620px;margin:auto;padding:0 3vw}header,.row,nav,.head{display:flex;align-items:center;gap:9px}header{min-height:76px;flex-wrap:wrap;padding-block:12px}header b{font:bold 28px Georgia;letter-spacing:-1px}header svg{width:36px}nav,.head{justify-content:space-between}.push{margin-left:auto}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #d9e3df;border-radius:9px;padding:8px 12px;min-width:0}button{cursor:pointer;font-weight:600}button:hover{background:#e6f3ed;color:#13574e}.primary,.on{background:var(--green);color:white;border-color:transparent}.plain{background:transparent;border:0;padding:6px 9px}.arr{font:23px/1 Georgia}.grid{display:grid;grid-template-columns: .96fr 1.15fr 1.12fr;gap:16px;margin-bottom:16px;align-items:stretch}section,dialog{min-width:0;border:1px solid var(--line);border-radius:19px;background:white;padding:20px;box-shadow:0 4px 12px #123c3205}h2,h3,p{margin:0}h2{font-size:17px}h3{font-size:15px}small,.sub{color:var(--muted);font-size:12px}.hero{background:#dfeee6;position:relative;overflow:hidden;border:0}.hero svg{position:absolute;bottom:0;left:0;width:100%;height:70%}.hero div{position:relative}.hero strong{font: bold 36px Georgia}.hero span{font-size:17px}.top section{min-height:210px}.ring{width:122px;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;flex:none}.ring b{width:77%;aspect-ratio:1;display:grid;place-items:center;background:white;border-radius:50%;font-size:24px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}.bars{display:flex;align-items:end;justify-content:space-around;height:143px;text-align:center;background:repeating-linear-gradient(0deg,transparent 0 33px,#edf1ef 33px 34px)}.bars button{width:14%;padding:0;font-size:12px}.bar{margin:4px auto;width:54%;border-radius:5px 5px 0 0;background:#aed7ca}.head{min-height:38px;margin-bottom:12px}.cal{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;gap:3px}.cal button{height:47px;border:0;padding:4px;font-weight:500}.cal button div{height:8px;line-height:7px}.cal i{width:6px;height:6px;margin:1px}.cal>*:nth-child(7n){color:#cb685d}.cal>*:nth-child(7n+6){color:#4578ac}.cal .other{opacity:.43}.cal .today{box-shadow:inset 0 0 0 1px var(--green)}.cal .on{color:white}.day{display:flex;gap:10px;border-top:1px solid var(--line);padding:9px 4px;min-height:60px;align-items:center}.focus{background:#f0f8f4;border-radius:10px}.day>button{width:45px;flex:none;padding:3px}.event{display:block;text-align:left;width:100%;border:none;border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 11%,white);margin:3px 0;font-size:13px;padding:7px;overflow-wrap:anywhere}.grow{flex:1;min-width:0;overflow-wrap:anywhere}.task{padding:13px 0;border-bottom:1px solid var(--line)}.check{width:21px;height:21px;border:1.5px solid #99b4ae;border-radius:7px;padding:0;flex:none}.task select{font-size:12px;padding:6px;border:0}.tabs{display:flex;gap:3px;flex-wrap:wrap;margin-bottom:10px}.tabs button{font-size:12px;padding:6px 9px}dialog{width:min(480px,95vw);color:inherit}dialog::backdrop{background:#102b2b66}label{display:block;margin:13px 0}label>*:not([type=checkbox]),canvas{display:block;width:100%;margin-top:4px}canvas{touch-action:none;border:1px solid var(--line);background:radial-gradient(#cbdcd5 1px,transparent 1px) 0 0/17px 17px;border-radius:10px}#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#193e38;color:white;padding:12px 18px;border-radius:14px;z-index:10}#toast:empty{display:none}.wrap{flex-wrap:wrap;overflow-wrap:anywhere;min-width:0;max-width:100%}.scroll{max-height:52vh;overflow:auto}.mobile{display:none}hr{border:0;border-top:1px solid var(--line);margin:16px 0}
 @media(max-width:1120px){section{padding:13px}.grid{gap:9px}main,header{padding-inline:1.5vw}.ring{width:96px}.row{gap:5px}.head{flex-wrap:wrap}}
@@ -6,13 +6,12 @@
 @media(max-width:660px){main,header{padding-inline:12px}.grid{display:block}.top{display:grid;grid-template-columns:42% 1fr}.top section{min-height:150px;padding:10px}.hero strong{font-size:23px}.hero span{font-size:12px}.ring{width:62px}.ring b{font-size:15px}.top h2{font-size:13px}.top .row{font-size:11px}.mobile{display:flex}.bottom section:not(.active){display:none}header b{font-size:23px}header button{font-size:12px;padding:8px}header{gap:5px}.desktop{display:none}header svg{width:26px}.cal button{height:44px}}
 </style>
 <header><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#137767"/><path d="M7 12Q15 11 20 16Q25 11 33 12V29Q25 28 20 32Q15 28 7 29Z" fill="#fff"/><path stroke="#137767" d="M20 15V32"/><circle cx="20" cy="9" r="4" fill="#ffce79"/></svg><b>Hibiki</b><small class="desktop">ひびき手帳</small><button class="push" onclick="settings()">Google 連携<span id="count"></span></button><button onclick="sync()" title="予定を更新" aria-label="予定を更新">↻</button><button class="primary" onclick="schedule()">＋ 予定</button></header>
-<main id="app"></main><dialog id="modal"></dialog><div id="toast" role="status"></div>
+<nav id="syncBar" class="row wrap" style="font-size:12px;max-width:1620px;margin:0 auto 12px;padding:0 3vw"></nav><main id="app"></main><dialog id="modal"></dialog><div id="toast" role="status"></div>
 <script>
 const $=id=>document.getElementById(id), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;'), pad=n=>String(n).padStart(2,'0'), key=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()), date=s=>new Date(s+'T12:00'), add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12), monday=d=>add(d,-((d.getDay()+6)%7)), fmt=d=>(d.getMonth()+1)+'/'+d.getDate(), days='日月火水木金土', seq=n=>Array.from({length:n},(_,i)=>i), colors=['#5886ce','#df9b40','#9582c4','#168874'], states=['未対応','進行中','保留','完了'], pri=['高','中','低'], inks=['#157e72','#8665c4'], dot=c=>'<i class="dot" style="background:'+c+'"></i>'
 let selected=new Date(), tab=1, filter=0, accounts=[], tasks=JSON.parse(localStorage.hibiki||'[]'), demo=false, real=tasks, timer, version=0, busy=false
 const start=()=>monday(new Date(selected.getFullYear(),selected.getMonth(),1)), now=()=>key(new Date())
 function msg(s){clearTimeout(timer);$('toast').textContent=s;timer=setTimeout(()=>$('toast').textContent='',4500)}
-function save(next){if(!demo){try{localStorage.hibiki=JSON.stringify(next)}catch{return alert('保存できません。空き容量とブラウザ設定を確認してください。')}real=next}tasks=next;$('modal').close();render()}
 function go(d,t=tab){let old=key(start());selected=d;tab=t;render();if(old!==key(start()))sync()}
 function month(n){go(new Date(selected.getFullYear(),selected.getMonth()+n,1))}
 function sample(){demo=!demo;tasks=demo?['販売プランを確認','週次レポートを作成','チームに資料を共有','次回の打ち合わせ準備','予約状況の確認','メール返信','経費精算'].map((title,i)=>({title,p:i%3,s:[1,0,2,0,3,3,3][i],due:key(add(selected,i)),lines:[]})):real;filter=0;render()}
@@ -51,41 +50,43 @@ c.onpointermove=e=>{if(e.pointerId===pointer)point(e)}
 c.onlostpointercapture=()=>pointer=null
 $('undo').onclick=()=>{lines.pop();draw()};draw()
 $('removeT').onclick=()=>{if(confirm('このタスクを削除しますか？'))save(tasks.filter((_,j)=>i!==j))}
-$('tf').onsubmit=e=>{e.preventDefault();let title=$('nameT').value.trim();if(!title&&!lines.length)return alert('名前か手書きメモを入力してください');let next=tasks.slice();next[i<0?next.length:i]={title,lines,due:$('due').value,p:+$('prio').value,s:+$('stage').value};filter=0;save(next)}
+$('tf').onsubmit=e=>{e.preventDefault();let title=$('nameT').value.trim();if(!title&&!lines.length)return alert('名前か手書きメモを入力してください');let next=tasks.slice();next[i<0?next.length:i]={id:t.id,title,lines,due:$('due').value,p:+$('prio').value,s:+$('stage').value};filter=0;save(next)}
 }
 let preferred=JSON.parse(localStorage.hibikiPair||'[]')
 function settings(){
-openBox('Google 連携・設定',`<p>各アカウントのメインカレンダーを表示します。ページ再読み込み後と認証期限切れ時は再接続してください。</p>
+openBox('Google 連携・設定',`<p>各アカウントのメインカレンダーを表示します。再読み込み後は保存されたメールアドレスを押して再接続できます。切断すると候補から消えます。</p>
 <details><summary>詳細設定（通常は変更不要）</summary><label>個人用アカウント設定を読み込む（任意）<input id="pairFile" type="file" accept=".json"></label><small>この端末の接続先候補です。アクセス制限機能ではありません。</small>
 <label>ウェブ用 OAuth クライアント ID<input id="cid" value="${esc(localStorage.hibikiClient||DEFAULT_ID)}" placeholder="…apps.googleusercontent.com"></label>
 <small>承認済みの JavaScript 生成元　${esc(location.origin)}</small></details>
 ${accounts.map((a,i)=>`<hr><div class="row">${dot(inks[i])}<span class="grow">${esc(a.email)} ${a.status}</span><button onclick="disconnect(${i})">切断</button></div>`).join('')}
-<p><button class="primary" id="connect">Google で追加・再接続</button>${preferred.map((mail,i)=>'<button style="display:block;margin-top:6px;max-width:100%;overflow-wrap:anywhere" onclick="login(preferred['+i+'])">'+esc(mail)+'</button>').join('')}</p><small id="info"></small><hr><h3>タスクと手書き</h3><p>このブラウザだけに保存されます。バックアップは個人情報を含む場合があります。</p><br><button onclick="backup()">書き出す</button><label>バックアップから復元<input type="file" accept=".json" id="restore"></label>`)
+<p><button class="primary" id="connect">Google で追加・再接続</button>${preferred.map((mail,i)=>'<button style="display:block;margin-top:6px;max-width:100%;overflow-wrap:anywhere" onclick="login(preferred['+i+'])">'+esc(mail)+'</button>').join('')}</p><small id="info"></small><hr><h3>タスクと手書き</h3><p>「タスク同期を設定」から個人用 Gmail で同期できます。バックアップは個人情報を含む場合があります。</p><br><button onclick="backup()">書き出す</button><label>バックアップから復元<input type="file" accept=".json" id="restore"></label>`)
 if(!window.google?.accounts?.oauth2&&!document.getElementById('gis')&&location.protocol==='https:'){
 let script=document.createElement('script');script.id='gis';script.src='https://accounts.google.com/gsi/client';script.onerror=()=>script.remove();document.head.append(script)}
-$('restore').onchange=async e=>{try{let data=JSON.parse(await e.target.files[0].text());if(!Array.isArray(data)||!data.every(t=>typeof t.title==='string'&&Number.isInteger(t.p)&&pri[t.p]&&Number.isInteger(t.s)&&states[t.s]&&typeof t.due==='string'&&(!t.due||/^\d{4}-\d\d-\d\d$/.test(t.due))&&Array.isArray(t.lines)&&t.lines.every(l=>Array.isArray(l)&&l.length&&l.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)))))throw Error();if(confirm('現在のタスクを上書きして '+data.length+' 件を復元しますか？')){demo=false;save(data)}}catch{alert('バックアップを確認してください')}}
+$('restore').onchange=async e=>{try{let data=JSON.parse(await e.target.files[0].text());if(!Array.isArray(data)||!data.every(t=>typeof t.title==='string'&&Number.isInteger(t.p)&&pri[t.p]&&Number.isInteger(t.s)&&states[t.s]&&typeof t.due==='string'&&(!t.due||/^\d{4}-\d\d-\d\d$/.test(t.due))&&Array.isArray(t.lines)&&t.lines.every(l=>Array.isArray(l)&&l.length&&l.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)))))throw Error();if(confirm('同期先を含め現在のタスクを上書きして '+data.length+' 件を復元しますか？')){demo=false;save(data.map(asTask))}}catch{alert('バックアップを確認してください')}}
 $('connect').onclick=()=>login()
 $('pairFile').onchange=async e=>{try{let p=JSON.parse(await e.target.files[0].text()).accounts;if(!Array.isArray(p)||p.length!==2||!p.every(m=>typeof m==='string'&&m.includes('@'))||p[0]===p[1])throw Error();localStorage.hibikiPair=JSON.stringify(p);preferred=p;settings()}catch{alert('アカウント設定ファイルを確認してください')}}
 }
 function backup(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(real)],{type:'application/json'}));a.download='Hibiki-'+now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
 window.addEventListener('storage',e=>{if(e.key==='hibiki'){real=JSON.parse(e.newValue||'[]');if(!demo){tasks=real;modal.close();render();msg('別タブの変更を反映しました')}}})
 const DEFAULT_ID='310002163537-huldhldv6ii348v1g868udctc47mae6i.apps.googleusercontent.com', api='https://www.googleapis.com/calendar/v3/calendars/primary/events'
-function disconnect(i){accounts.splice(i,1);sync();settings()}
+function disconnect(i){preferred=preferred.filter(m=>m!==accounts[i].email);localStorage.hibikiPair=JSON.stringify(preferred);accounts.splice(i,1);sync();settings()}
 function login(hint){
 let id=$('cid').value.trim()
 if(location.protocol==='file:')return alert('Google連携には GitHub Pages または localhost が必要です')
 if(!/^[\w-]+\.apps\.googleusercontent\.com$/.test(id))return alert('ウェブ用のクライアント ID を確認してください')
 if(!window.google?.accounts?.oauth2&&$('gis')){$('info').textContent='Google 認証を準備中です。数秒後にもう一度押してください。';return}if(!window.google?.accounts?.oauth2){$('info').textContent='Google 認証を読み込んでいます…';let s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.onload=()=>{$('info').textContent='準備完了。もう一度追加ボタンを押してください。'};s.onerror=()=>alert('Google に接続できません');document.head.append(s);return}
 localStorage.hibikiClient=id
-google.accounts.oauth2.initTokenClient({client_id:id,scope:'openid email https://www.googleapis.com/auth/calendar.events.owned',hint:hint||undefined,prompt:hint?'':'select_account',error_callback:()=>alert('認証画面を確認してください'),callback:async r=>{
+google.accounts.oauth2.initTokenClient({client_id:id,scope:'openid email https://www.googleapis.com/auth/calendar.events.owned',login_hint:hint||undefined,prompt:hint?'':'select_account',error_callback:()=>alert('認証画面を確認してください'),callback:async r=>{
 try{if(!r.access_token)throw Error()
 let a={token:r.access_token,events:[],status:'',expires:Date.now()+1000*r.expires_in}
 let u=await request(a,'https://openidconnect.googleapis.com/v1/userinfo')
 if(!u.email||!u.sub)throw Error()
 if(hint&&hint.toLowerCase()!==u.email.toLowerCase())return alert('選んだアドレスと認証結果が異なります。Google で追加から本人のアカウントを確認してください。')
+if(!r.scope?.includes('calendar.events.owned'))return alert('カレンダー権限が未許可です。もう一度接続し、予定の権限にチェックしてください。')
 a.email=u.email;a.sub=u.sub
 let i=accounts.findIndex(x=>x.sub===a.sub)
 if(i<0&&accounts.length===2)return alert('先に1件切断してください')
+if(!preferred.includes(a.email)){preferred=[...new Set([...accounts.map(x=>x.email),a.email,...preferred])].slice(0,2);localStorage.hibikiPair=JSON.stringify(preferred)}
 accounts[i<0?accounts.length:i]=a;accounts.sort((a,b)=>preferred.indexOf(a.email)-preferred.indexOf(b.email));demo=false;tasks=real;$('modal').close();sync()
 setTimeout(()=>{if(accounts.includes(a)){a.token='';a.events=[];a.status='要再接続';render()}},r.expires_in*1000)
 }catch{alert('Google 認証に失敗しました。設定と許可を確認してください')}}}).requestAccessToken()
@@ -131,6 +132,159 @@ try{await request(a,api,{summary,visibility:vis,start:full?{date:x}:{dateTime:fr
 if(b.isConnected)$('modal').close();selected=date(x);tab=1;sync();msg('登録しました　'+a.email)
 }catch(err){alert('登録を確認できません。'+err.message+'\n再試行前に Google カレンダーで重複がないか確認してください。')}finally{busy=false;b.disabled=false;b.textContent='Google カレンダーに登録'}}
 }
+// One replica per browser. Changes to different records merge independently.
+const dbKey='hibiki.v2', device=localStorage.hibikiDevice ||= crypto.randomUUID()
+let owner=localStorage.hibikiOwner||'', driveSession=null, running=false, dirty=false, state='', promptInstall=null
+const validTask=t=>t&&typeof t.title==='string'&&Number.isInteger(t.p)&&pri[t.p]&&Number.isInteger(t.s)&&states[t.s]&&typeof t.due==='string'&&(!t.due||/^\d{4}-\d\d-\d\d$/.test(t.due))&&Array.isArray(t.lines)&&t.lines.every(l=>Array.isArray(l)&&l.length&&l.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)))
+const asTask=t=>({title:t.title,p:t.p,s:t.s,due:t.due,lines:t.lines})
+const uuid=()=>crypto.randomUUID()
+let records=localStorage[dbKey]?JSON.parse(localStorage[dbKey]):real.map(t=>({...asTask(t),id:uuid(),rev:1,by:device}))
+function merge(...sets){
+ let map=new Map()
+ for(let rows of sets)for(let t of rows){
+ if(!t||typeof t.id!=='string'||typeof t.by!=='string'||!Number.isSafeInteger(t.rev)||t.rev<1||(!t.deleted&&!validTask(t)))throw Error('データ形式を確認してください')
+ let old=map.get(t.id)
+ if(!old||old.rev<t.rev||(old.rev===t.rev&&old.by<t.by))map.set(t.id,t)
+ }
+ return [...map.values()].sort((a,b)=>a.id.localeCompare(b.id))
+}
+function persist(rows){
+ let packed=JSON.stringify(rows)
+ if(localStorage[dbKey]!==packed)localStorage[dbKey]=packed
+ records=rows;real=rows.filter(t=>!t.deleted);if(!demo)tasks=real
+}
+persist(records)
+function save(next){
+ if(demo){tasks=next;$('modal').close();render();return}
+ try{
+ let old=new Map(real.map(t=>[t.id,t])),keep=new Set(next.map(t=>t.id))
+ let edits=next.filter(t=>!t.id||old.get(t.id)!==t).map(t=>({...asTask(t),id:t.id||uuid(),rev:(old.get(t.id)?.rev||0)+1,by:device}))
+ for(let t of real)if(!keep.has(t.id))edits.push({id:t.id,rev:t.rev+1,deleted:true,by:device})
+ persist(merge(records,JSON.parse(localStorage[dbKey]||'[]'),edits))
+ }catch{return alert('端末の空き容量を確認してください。変更は未保存です。')}
+ $('modal').close();render();refreshBar();queueSync();remind()
+}
+window.addEventListener('storage',e=>{
+ if(e.key===dbKey&&e.newValue){
+ if($('tf')&&$('modal').open){msg('別タブの更新は編集後に反映します');return}
+ persist(merge(records,JSON.parse(e.newValue)));render();refreshBar()
+ }
+ if(e.key==='hibikiOwner'){driveSession=null;owner=e.newValue||'';refreshBar()}
+})
+const dueNow=()=>real.filter(t=>t.s!==3&&t.due&&t.due<=now())
+function activeDrive(){return owner&&driveSession&&driveSession.expires>Date.now()&&owner===driveSession.email}
+function refreshBar(){
+ let due=dueNow().length
+ $('syncBar').innerHTML='<button class="plain" onclick="toolsPanel()">☁　'+(owner?localStorage.hibikiPause==='yes'?'同期停止中':(activeDrive()?esc(state||'同期準備中'):'同期を再接続'):'タスク同期を設定')+'</button><button class="plain" onclick="toolsPanel()">期限通知 '+(localStorage.hibikiNotify==='yes'?'ON':'OFF')+(due?' ・ 本日まで '+due+' 件':'')+'</button><button class="plain" onclick="installApp()">ホームに追加</button>'
+}
+function toolsPanel(){
+ openBox('同期・通知の設定',`<h3>タスクと手書き</h3><p class="grow">${owner?esc(owner):'端末内に保存中'}　${real.length} 件（完了含む）</p>
+ <p>個人用 Gmail の Google Drive にある手帳専用領域を使用します。既存のタスクも送信されます。各端末で同じアカウントを使用してください。</p>
+ <p class="sub">変更時と表示中の約1分ごとに同期。削除も反映されます。同じタスクを同時に編集した場合は片方の変更が優先されます。</p><br>
+ <button class="primary" id="driveBtn">${activeDrive()?'今すぐ同期':owner?'同期を再接続':'個人用 Gmail で同期を開始'}</button>
+ ${owner?'<button onclick="pauseDrive()">同期を停止</button>':''}
+ <p id="driveMsg" role="status"></p><hr><h3>期限通知</h3>
+ <p>本日までの未完了タスクは ${dueNow().length} 件です。手帳を開いている間と再表示時、午前9時以降に件数を通知します。閉じている間は配信しません。</p>
+ <button onclick="toggleNotify()">通知を${localStorage.hibikiNotify==='yes'?'オフ':'オン'}にする</button>
+ <hr><button onclick="backup()">端末のバックアップを書き出す</button>`)
+ $('driveBtn').onclick=()=>{if(activeDrive()){$('modal').close();queueSync()}else authorizeDrive()}
+ loadGIS()
+}
+function loadGIS(){
+ if(window.google?.accounts?.oauth2||$('gis'))return
+ let script=document.createElement('script');script.id='gis';script.src='https://accounts.google.com/gsi/client';script.onerror=()=>script.remove();document.head.append(script)
+}
+function pauseDrive(){
+ if(!confirm('この端末の同期を停止します。端末とDriveのデータは残ります。'))return
+ localStorage.hibikiPause='yes';driveSession=null;state='';$('modal').close();refreshBar()
+}
+function authorizeDrive(){
+ if(!window.google?.accounts?.oauth2){loadGIS();$('driveMsg').textContent='認証を準備しています。数秒後に再度押してください。';return}
+ const hint=owner||accounts.find(a=>a.email.endsWith('@gmail.com'))?.email||preferred.find(m=>m.endsWith('@gmail.com'))
+ const scope='https://www.googleapis.com/auth/drive.appdata'
+ google.accounts.oauth2.initTokenClient({client_id:DEFAULT_ID,scope:'openid email '+scope,include_granted_scopes:false,login_hint:hint,prompt:owner?'':'select_account',error_callback:()=>msg('認証画面を確認してください'),callback:async r=>{
+ try{
+ if(!r.access_token||!r.scope?.split(' ').includes(scope))return alert('アプリ独自のデータへのアクセスを許可してください')
+ let a={token:r.access_token,expires:Date.now()+r.expires_in*1000}
+ let u=await request(a,'https://openidconnect.googleapis.com/v1/userinfo')
+ if(!u.email_verified||!u.email.endsWith('@gmail.com')||(owner&&u.email!==owner))return alert('この端末の個人用 Gmail を選んでください')
+ if(!owner&&!confirm(u.email+' の手帳専用領域と、この端末のタスク・手書き全件を同期しますか？'))return
+ owner=localStorage.hibikiOwner=u.email;localStorage.removeItem('hibikiPause')
+ driveSession={...a,email:owner};$('modal').close();queueSync()
+ }catch{alert('同期を開始できませんでした。端末のデータは保持しています。')}
+ }}).requestAccessToken()
+}
+const driveRoot='https://www.googleapis.com/drive/v3/files',uploadRoot='https://www.googleapis.com/upload/drive/v3/files'
+async function driveAPI(a,url,method='GET',body,type){
+ if(a!==driveSession||!activeDrive())throw Error('再接続が必要です')
+ let res=await fetch(url,{method,body,headers:{Authorization:'Bearer '+a.token,...(type?{'Content-Type':type}:{})},cache:'no-store',signal:AbortSignal.timeout(20000)})
+ if(!res.ok){if(res.status===401)driveSession=null;throw Error('Drive '+res.status)}
+ return res.json()
+}
+async function transfer(a){
+ let files=[],page,params=new URLSearchParams({spaces:'appDataFolder',q:"trashed = false and name contains 'hibiki-v2-'",fields:'nextPageToken,files(id,name)',pageSize:100})
+ do{page=await driveAPI(a,driveRoot+'?'+params);files.push(...page.files);if(page.nextPageToken)params.set('pageToken',page.nextPageToken)}while(page.nextPageToken)
+ let self='hibiki-v2-'+device+'.json',remote=[],mine
+ for(let file of files){
+ if(!/^hibiki-v2-[a-f0-9-]+\.json$/.test(file.name))continue
+ let data=await driveAPI(a,driveRoot+'/'+encodeURIComponent(file.id)+'?alt=media')
+ if(!Array.isArray(data))throw Error('同期データ異常')
+ remote.push(data);if(file.name===self)mine={file,data}
+ }
+ if(a!==driveSession||!activeDrive())return
+ if($('modal').open){state='画面を閉じると同期';return}
+ let joined=merge(records,JSON.parse(localStorage[dbKey]||'[]'),...remote)
+ if(JSON.stringify(records)!==JSON.stringify(joined)){persist(joined);render()}
+ let json=JSON.stringify(joined)
+ if(mine){
+ if(JSON.stringify(mine.data)!==json)await driveAPI(a,uploadRoot+'/'+encodeURIComponent(mine.file.id)+'?uploadType=media','PATCH',json,'application/json')
+ }else if(joined.length){
+ let boundary='hibiki'+uuid(),meta=JSON.stringify({name:self,parents:['appDataFolder'],mimeType:'application/json'})
+ let body=['--'+boundary,'Content-Type: application/json; charset=UTF-8','',meta,'--'+boundary,'Content-Type: application/json; charset=UTF-8','',json,'--'+boundary+'--',''].join('\r\n')
+ await driveAPI(a,uploadRoot+'?uploadType=multipart','POST',body,'multipart/related; boundary='+boundary)
+ }
+ if(a===driveSession)state='同期済み '+clock(new Date())
+}
+async function queueSync(){
+ if(!activeDrive()){refreshBar();return}
+ if(running){dirty=true;return}
+ running=true;state='同期中…';refreshBar()
+ try{let a=driveSession;if(navigator.locks)await navigator.locks.request('hibiki-v2',()=>transfer(a));else await transfer(a)}
+ catch(e){state='未同期 ・ 再試行';msg('同期できません。端末に保存済みです。'+(e.message.startsWith('Drive')?e.message:''))}
+ finally{running=false;refreshBar();if(dirty){dirty=false;queueSync()}}
+}
+$('modal').addEventListener('close',()=>{if(state==='画面を閉じると同期')queueSync()})
+async function remind(force=false){
+ refreshBar()
+ if(localStorage.hibikiNotify!=='yes'||!('Notification' in window)||Notification.permission!=='granted')return
+ let count=dueNow().length,stamp=now()+'-'+count
+ if(!force&&(!count||new Date().getHours()<9||stamp===localStorage.hibikiSent))return
+ try{
+ let options={body:'本日までの未完了タスクは '+count+' 件です',tag:'hibiki-due',icon:'icon-192.png'}
+ let reg=await navigator.serviceWorker?.getRegistration()
+ if(reg?.active)await reg.showNotification('ひびき手帳',options);else new Notification('ひびき手帳',options)
+ localStorage.hibikiSent=stamp
+ }catch{msg('端末の通知設定を確認してください')}
+}
+async function toggleNotify(){
+ if(localStorage.hibikiNotify==='yes')localStorage.hibikiNotify='no'
+ else{
+ if(!('Notification' in window))return alert('このブラウザは通知未対応です。iPhone・iPadはホーム画面に追加して開いてください。')
+ if(await Notification.requestPermission()!=='granted')return alert('通知は許可されていません')
+ localStorage.hibikiNotify='yes';remind(true)
+ }
+ $('modal').close();refreshBar()
+}
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptInstall=e})
+async function installApp(){
+ if(promptInstall){await promptInstall.prompt();promptInstall=null;return}
+ openBox('ホーム画面に追加','<p>iPhone・iPad は Safari の共有メニューから「ホーム画面に追加」を選びます。</p><hr><p>Android は Chrome のメニューから「ホーム画面に追加」、PC は Chrome または Edge のメニューからアプリのインストールを選びます。</p><p>追加後も同じ個人用 Gmail で同期を開始してください。</p>')
+}
+if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>msg('ホーム画面用の設定を確認してください'))
+function tick(){if(!document.hidden){queueSync();remind()}}
+setInterval(tick,60000);document.addEventListener('visibilitychange',tick);window.addEventListener('online',tick)
+refreshBar();remind()
+
 render()
 </script></html>
 
